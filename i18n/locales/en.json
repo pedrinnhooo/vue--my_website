@@ -339,7 +339,7 @@
     "about": {
         "hero": {
             "title": "About",
-            "headline": "Principal Flutter Engineer | Front-end Specialist | AI Engineer | UI/UX Designer | Firebase | iGaming | Finance",
+            "headline": "Staff Flutter Engineer | Front-end Specialist | AI Engineer | UI/UX Designer | Firebase | iGaming | Finance",
             "location": "São Paulo, SP, Brazil · On-site / Remote",
             "openTo": "Open to work"
         },
@@ -404,13 +404,13 @@
                     "location": "São Paulo, São Paulo, Brazil · On-site",
                     "roles": [
                         {
-                            "title": "Principal Flutter Engineer",
+                            "title": "Lead Flutter Engineer",
                             "period": "Nov 2025 - Present · 1 yr 1 mo",
                             "sections": [
                                 {
                                     "title": null,
                                     "items": [
-                                        "As a Principal Flutter Engineer, I drive mobile architecture, hands-on development, and technical strategy across multiple products, overseeing the entire lifecycle from architecture and implementation to testing, deployment, and app store management."
+                                        "As a Lead Flutter Engineer, I drive mobile architecture, hands-on development, and technical strategy across multiple products, overseeing the entire lifecycle from architecture and implementation to testing, deployment, and app store management."
                                     ]
                                 },
                                 {
